@@ -2,8 +2,6 @@
 
 I am a Master's student in Economics at Humboldt-Universität zu Berlin and a Research Assistant at the ROCKWOOL Foundation Berlin.
 
-My research interests lie in applied microeconomics with a particular focus on migration, gender, and inequality. 
-
 
 ---
 
@@ -11,9 +9,8 @@ My research interests lie in applied microeconomics with a particular focus on m
 
 - Applied Microeconomics
 - Labour Economics
-- Development Economics
 - Political Economy
-- Economics of Migration
+- Migration Economics
 - Gender and Inequality
 
 ---
